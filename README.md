@@ -1,4 +1,14 @@
-# UI testing lab
+# UI Testing Lab
+
+## Test Scenario and Results
+
+This university lab automates a web form and a customer-to-admin workflow in QuickPizza, a demo application. The main scenario verifies that the recommendation matches the customer's selection and appears in the admin list. The same workflow is covered with Selenium IDE, Selenium WebDriver and JUnit, Robot Framework, and Cypress.
+
+- [Cypress scenario](cypress/cypress/e2e/pizza-scenario.cy.js)
+- [Selenium Page Object test](selenium-java/src/test/java/uilab/QP01PageObjectTest.java)
+- [Recorded test results](RESULTS.md)
+
+## Tools and Run Instructions
 
 Chrome: 156.0.8078.80 (64-bit). ChromeDriver: 156.0.8078.80.
 
